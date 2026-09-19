@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "amorey.hotcorner",
+  "name": "Hot corner",
+  "version": "1.0.0",
+  "author": "amorey",
+  "description": "Mac-style hot corner: rest the pointer in the top-left corner to open the Omarchy menu (like Super+Space)",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Service.qml" }
+}
