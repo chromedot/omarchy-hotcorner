@@ -30,7 +30,7 @@ The hotspots never take keyboard focus or reserve any screen space.
 You need Omarchy with shell plugins (Omarchy Quattro or later). Then run:
 
 ```sh
-omarchy plugin add https://github.com/GITHUB_USER/omarchy-hotcorner.git --enable
+omarchy plugin add https://github.com/chromedot/omarchy-hotcorner.git --enable
 ```
 
 Omarchy shows a security warning and asks you to confirm, because plugins run
